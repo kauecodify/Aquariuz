@@ -10,7 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body>
+<body class="door-locked">
 
   <header class="nav" id="topo">
     <div class="container nav-inner">
@@ -187,5 +187,22 @@
     </div>
   </footer>
 
+  <!-- PORTA TRANSPARENTE DESLIZANTE -->
+  <div class="door-overlay" id="door">
+    <div class="door-panel" id="doorPanel" role="button" tabindex="0" aria-label="Porta de entrada: deslize para abrir o site">
+      <div class="door-shine" aria-hidden="true"></div>
+      <div class="door-content">
+        <span class="brand-mark door-mark">AQ</span>
+        <h2 class="door-title">Aquariuz</h2>
+        <p class="door-sub">Infraestrutura subterrânea resiliente · 6G-Ready</p>
+        <button class="btn btn-primary door-open-btn" id="doorOpen" type="button">Deslize para abrir ⟶</button>
+        <span class="door-hint">arraste a porta para o lado ou toque no botão</span>
+      </div>
+      <div class="door-handle" aria-hidden="true"></div>
+      <div class="door-edge" aria-hidden="true"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>

@@ -186,3 +186,92 @@ h1, h2, h3 { font-family: "Sora", system-ui, sans-serif; line-height: 1.2; }
   .hero { padding: 56px 0 48px; }
   .section { padding: 60px 0; }
 }
+
+/* PORTA TRANSPARENTE DESLIZANTE */
+body.door-locked { overflow: hidden; }
+
+.door-overlay {
+  position: fixed; inset: 0; z-index: 100;
+}
+
+.door-panel {
+  position: absolute; inset: 0;
+  display: grid; place-items: center;
+  background: linear-gradient(
+    105deg,
+    rgba(148, 184, 220, 0.14),
+    rgba(255, 255, 255, 0.06) 42%,
+    rgba(56, 189, 248, 0.12)
+  );
+  backdrop-filter: blur(22px) saturate(1.35);
+  -webkit-backdrop-filter: blur(22px) saturate(1.35);
+  cursor: grab;
+  touch-action: none;
+  transform: translateX(0);
+  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  box-shadow:
+    inset -1px 0 0 rgba(255, 255, 255, 0.22),
+    -30px 0 80px rgba(0, 0, 0, 0.35);
+  will-change: transform;
+}
+
+.door-panel.dragging {
+  transition: none;
+  cursor: grabbing;
+}
+
+.door-overlay.door-open { pointer-events: none; }
+
+.door-overlay.door-open .door-content,
+.door-overlay.door-open .door-handle,
+.door-overlay.door-open .door-edge { opacity: 0; transition: opacity 0.35s ease; }
+
+.door-content {
+  text-align: center;
+  display: flex; flex-direction: column; align-items: center; gap: 14px;
+  padding: 0 24px;
+  pointer-events: none;
+}
+
+.door-content .door-open-btn { pointer-events: auto; }
+
+.door-mark {
+  width: 72px; height: 72px; border-radius: 20px; font-size: 28px;
+  box-shadow: 0 12px 40px rgba(56, 189, 248, 0.35);
+}
+
+.door-title { font-size: clamp(34px, 6vw, 60px); font-weight: 800; letter-spacing: -0.02em; }
+
+.door-sub { color: var(--muted); font-size: 15px; letter-spacing: 0.04em; }
+
+.door-open-btn { margin-top: 10px; border: none; }
+
+.door-hint { color: var(--muted); font-size: 12.5px; letter-spacing: 0.06em; text-transform: uppercase; }
+
+.door-handle {
+  position: absolute; right: 26px; top: 50%;
+  transform: translateY(-50%);
+  width: 10px; height: 130px; border-radius: 999px;
+  background: linear-gradient(180deg, #9db0cc, #38bdf8);
+  box-shadow: 0 0 28px rgba(56, 189, 248, 0.65);
+  animation: door-handle-pulse 2.2s ease-in-out infinite;
+}
+
+.door-edge {
+  position: absolute; right: 0; top: 0; bottom: 0; width: 3px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.05), rgba(56,189,248,0.75), rgba(255,255,255,0.05));
+}
+
+@keyframes door-handle-pulse {
+  0%, 100% { opacity: 1; box-shadow: 0 0 20px rgba(56, 189, 248, 0.45); }
+  50% { opacity: 0.7; box-shadow: 0 0 36px rgba(56, 189, 248, 0.85); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .door-panel { transition-duration: 0.15s; }
+  .door-handle { animation: none; }
+}
+
+@media (max-width: 560px) {
+  .door-handle { right: 14px; height: 90px; }
+}
