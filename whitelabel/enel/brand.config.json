@@ -1,0 +1,25 @@
+{
+  "slug": "enel",
+  "name": "Enel Distribuição São Paulo (ex-Eletropaulo)",
+  "initials": "EN",
+  "status": "sandbox",
+  "type": "energy",
+  "theme": { "primary": "#0072ce", "accent": "#ffdd00", "bg": "#0a1020", "card": "#101a30", "line": "#22304d" },
+  "headline": "Microtrincheira e ductos sob as normas Enel SP: afastamento e barreira mecânica nas redes subterrâneas.",
+  "subheadline": "Cruzamento com a BDGD (ANEEL SIG-R) e as Normas Técnicas Enel antes de qualquer corte em via com rede da distribuidora.",
+  "footer": "© Aquariuz × Enel Distribuição São Paulo — uso institucional sujeito à homologação",
+  "kpis": [
+    { "value": "0,30 m", "label": "Afastamento horizontal mínimo de rede BT/MT (barreira mecânica)" },
+    { "value": "BDGD", "label": "Camada oficial da distribuidora (ANEEL SIG-R)" },
+    { "value": "NT 6.002", "label": "Norma de fornecimento consultada no projeto" }
+  ],
+  "codes": [
+    { "title": "Normas Técnicas", "detail": "NT 6.002 (fornecimento BT) · NT 6.009/6.010 (geradores com paralelismo) · Especificações Técnicas de autoconstrução" },
+    { "title": "Datasets", "detail": "BDGD — Base de Dados Geográfica da Distribuidora (Módulo 10 PRODIST / SIG-R ANEEL) · as-built da distribuidora" },
+    { "title": "Regras de obra", "detail": "Proibido cruzamento sem análise prévia com LDA/LDS/SED da Enel · ART obrigatória · barreira mecânica em cruzamentos" }
+  ],
+  "lastCrossFindings": [
+    { "severity": "blocker", "title": "Duct bank MT (SED-12345) cruzando a vala a 18 cm", "detail": "Afastamento < 0,30 m sem barreira — realinhar trecho ou inserir placa polimérica como barreira" },
+    { "severity": "ok", "title": "Poste E-4421 (luminária pública)", "detail": "Ancoragem do pedestal a 1,2 m — dentro do afastamento" }
+  ]
+}
