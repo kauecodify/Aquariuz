@@ -1,0 +1,23 @@
+{
+  "slug": "eletropaulo",
+  "name": "Eletropaulo (legado — hoje Enel Distribuição São Paulo)",
+  "initials": "EP",
+  "status": "sandbox",
+  "type": "energy",
+  "theme": { "primary": "#e11d48", "accent": "#fbbf24", "bg": "#140a10", "card": "#221018", "line": "#3d2230" },
+  "headline": "As-builts históricos da Eletropaulo sob controle: nenhum duto antigo esquecido na vala.",
+  "subheadline": "Conector de legado para redes antigas documentadas pela Eletropaulo antes da marca Enel — camada crítica para o cruzamento água×energia.",
+  "footer": "© Aquariuz × Eletropaulo (legado) — as-builts históricos",
+  "kpis": [
+    { "value": "legado", "label": "As-builts pré-Enel integrados como camada histórica" },
+    { "value": "GPR", "label": "Confirmação de campo obrigatória (docs/07 Fase 0)" },
+    { "value": "hash", "label": "Todo achado imutável no escrow (padrão TCU)" }
+  ],
+  "codes": [
+    { "title": "Codificação de legado", "detail": "Postes E-XXXXX e SED-XXXXX herdados da codificação Eletropaulo (mantidos pela Enel SP) · plantas de redes antigas BT/MT" },
+    { "title": "Datasets", "detail": "BDGD anual (sucessora das bases cartográficas Eletropaulo) · plantas em papel digitalizadas · registro GPR de campo" }
+  ],
+  "lastCrossFindings": [
+    { "severity": "critical", "title": "Rede BT legada não mapeada na BDGD", "detail": "Achado GPR a 1,8 m de profundidade no trecho km 0+400 — rebater as-built no escrow e notificar distribuidora" }
+  ]
+}

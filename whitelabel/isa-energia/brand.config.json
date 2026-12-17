@@ -1,0 +1,24 @@
+{
+  "slug": "isa-energia",
+  "name": "ISA Energia Brasil / ISA CTEEP (transmissão)",
+  "initials": "IS",
+  "status": "sandbox",
+  "type": "energy-transmission",
+  "theme": { "primary": "#00a86b", "accent": "#84cc16", "bg": "#081410", "card": "#0f2418", "line": "#1d4030" },
+  "headline": "Faixa de servidão de transmissão sob controle: nada de vala dentro do corredor sem autorização do ONS/agente.",
+  "subheadline": "Conector para ativos de transmissão (linhas ≥ 69 kV, torres e faixas de servidão) antes do traçado da microtrincheira.",
+  "footer": "© Aquariuz × ISA Energia Brasil — uso institucional sujeito à homologação",
+  "kpis": [
+    { "value": "69–550 kV", "label": "Faixas de tensão monitoradas no cruzamento" },
+    { "value": "FAIXA", "label": "Servidão georreferenciada consultada pré-traçado" },
+    { "value": "ONS", "label": "Coordenação de operação para intervenções próximas" }
+  ],
+  "codes": [
+    { "title": "Ativos", "detail": "Linhas de transmissão (código ONS `LT-XXXX`), torres numeradas sequencialmente por linha, faixas de servidão (largura por tensão)" },
+    { "title": "Sistemas", "detail": "Modelo de rede do ONS · Plataforma Colaborativa para Centros de Operação (ISA CTEEP/ONS, P&D ANEEL) · RAP/regulatório ANEEL" },
+    { "title": "Regra crítica", "detail": "Nenhum duto/vala dentro da faixa de servidão sem autorização do agente; trabalho sob linha energizada segue NR-10/IT ONS" }
+  ],
+  "lastCrossFindings": [
+    { "severity": "ok", "title": "Traçado fora das faixas de servidão", "detail": "Distância mínima ao corredor LT-8105: 210 m — sem restrição" }
+  ]
+}

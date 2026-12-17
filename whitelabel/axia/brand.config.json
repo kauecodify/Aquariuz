@@ -1,0 +1,24 @@
+{
+  "slug": "axia",
+  "name": "Axia Energia (ex-EDP São Paulo)",
+  "initials": "AX",
+  "status": "sandbox",
+  "type": "energy",
+  "theme": { "primary": "#7c3aed", "accent": "#ec4899", "bg": "#120a1a", "card": "#1e1230", "line": "#3a2550" },
+  "headline": "Ramal subterrâneo e padrões técnicos Axia integrados ao traçado óptico.",
+  "subheadline": "Conector para a área de concessão da ex-EDP São Paulo (Vale do Paraíba/SP) com os Padrões Técnicos corporativos.",
+  "footer": "© Aquariuz × Axia Energia — uso institucional sujeito à homologação",
+  "kpis": [
+    { "value": "PT.DT.PDN", "label": "Padrões Técnicos corporativos consultados" },
+    { "value": "75 kW", "label": "Limite BT por unidade consumidora (padrão de ligação)" },
+    { "value": "REN 1000/2021", "label": "Marco regulatório de fornecimento" }
+  ],
+  "codes": [
+    { "title": "Sistema Normativo Corporativo", "detail": "Padrões Técnicos codificados (ex.: PT.DT.PDN.00068 — fornecimento em tensão secundária) · 'Ramal de Entrada Subterrâneo – Baixa Tensão'" },
+    { "title": "Datasets", "detail": "BDGD (ANEEL SIG-R) · as-built da distribuidora · agências de atendimento para interferências pré-obras civis" },
+    { "title": "Regra de obra", "detail": "Antes do início da obra civil, contato formal com a distribuidora; paralelismo de geradores segue documentos específicos" }
+  ],
+  "lastCrossFindings": [
+    { "severity": "warning", "title": "Ramal subterrâneo BT a 0,34 m da vala", "detail": "Afastamento ≥ 0,30 m atendido — registrar barreira e seguir monitoramento" }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "slug": "aquariuz",
+  "name": "Aquariuz",
+  "initials": "AQ",
+  "status": "homologated",
+  "theme": { "primary": "#38bdf8", "accent": "#818cf8", "bg": "#0b1220", "card": "#131e33", "line": "#22304d" },
+  "headline": "Infraestrutura subterrânea que não cai — e calçada liberada em 3 horas.",
+  "subheadline": "Anel óptico duplo, vedação polimérica IP68 e Cimento Rápido 3 Horas Alchemy. Disponibilidade 99,999%.",
+  "footer": "© 2025 Aquariuz — Infraestrutura Subterrânea Resiliente 6G-Ready",
+  "kpis": [
+    { "value": "99,999%", "label": "Disponibilidade-alvo (≤ 5,26 min/ano)" },
+    { "value": "< 50 ms", "label": "Comutação do anel (ERPS)" },
+    { "value": "3 h", "label": "Liberação da calçada" }
+  ],
+  "codes": [
+    { "title": "Normas de projeto", "detail": "ABNT NBR 14565, NBR 15975, NBR 9050, NBR 16697; IEC 60794-1-22; ITU-T G.654.E/G.652.D/G.8032" },
+    { "title": "Segurança do trabalho", "detail": "NR-10, NR-18, NR-35, NR-06" },
+    { "title": "Vedação", "detail": "IP68 / IK10 — placas PEAD 20 mm + EPDM Shore A 50–60" }
+  ],
+  "lastCrossFindings": []
+}

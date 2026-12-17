@@ -1,0 +1,26 @@
+{
+  "slug": "daee",
+  "name": "SP Águas — Agência de Águas do Estado de São Paulo (DAEE)",
+  "initials": "DA",
+  "status": "sandbox",
+  "type": "water",
+  "theme": { "primary": "#0ea5e9", "accent": "#22d3ee", "bg": "#081319", "card": "#0f2230", "line": "#1c3a4d" },
+  "headline": "Interferências hídricas sob controle: outorga, CFO e lençol freático no primeiro dia de projeto.",
+  "subheadline": "Integração com os sistemas de outorga e fiscalização da SP Águas (DAEE) para travessias e obras em vias com interferência hídrica.",
+  "footer": "© Aquariuz × SP Águas (DAEE) — uso institucional sujeito à homologação",
+  "kpis": [
+    { "value": "1.630/31/34/35/36", "label": "Portarias DAEE 2017 cobertas pelo fluxo" },
+    { "value": "CFO", "label": "Código de Fonte Outorgada rastreado por poço" },
+    { "value": "72 h", "label": "Validação de imersão (gate do piloto)" }
+  ],
+  "codes": [
+    { "title": "Sistemas DAEE/SP Águas", "detail": "Sistema de Outorga Eletrônica · SIGAM/SEMIL · Painel de Outorgas · GRAPROHAB · SIDECC-R · PROFISC" },
+    { "title": "Instrumentos de uso", "detail": "DVI · Outorga de Direito de Uso · Cadastro de Isenção (Portaria DAEE 1.630/2017; isentos: 1.631/2017)" },
+    { "title": "Interferências de obra", "detail": "Travessias aéreas/subterrâneas em corpos d'água (Portaria 1.635/2017) · rebaixamento de lençol freático (Portaria 1.634/2017) · remediação (1.636/2017)" },
+    { "title": "Codificação de ativos", "detail": "CFO-XXXXX (fonte outorgada/poço) · UGRHI (bacia) · ponto de interferência georreferenciado (SIRGAS 2000 / UTM 23S)" }
+  ],
+  "lastCrossFindings": [
+    { "severity": "warning", "title": "Poço CFO-01847 a 41 m da trincheira", "detail": "Raio de proteção sanitário 50 m (Portaria 1.631) — exigida barreira mecânica e registro no escrow" },
+    { "severity": "ok", "title": "Galeria de drenagem RL-0234 cruzada perpendicular", "detail": "Afastamento vertical 0,25 m e manta de proteção — conforme manual de vias" }
+  ]
+}
